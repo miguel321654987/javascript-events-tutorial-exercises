@@ -1,7 +1,12 @@
+
 window.onload = function myLoadFunction() {
 	alert("The website just finished loading!");
-	// Some code here
-	
-};
 
-// The listener function here
+	// The listener function here (registered after the DOM is ready)
+	const button = document.getElementById("theGreen");
+	
+		button.addEventListener("click", function() {
+			alert("woohoo!");
+		
+	})
+};
